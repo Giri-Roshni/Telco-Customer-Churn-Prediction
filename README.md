@@ -94,6 +94,9 @@ Churn
 ![alt text](<screenshots/Screenshot 2025-08-21 223810.png>)
 ![alt text](<screenshots/Screenshot 2025-08-21 223748.png>)
 
+## Author
+Roshani
+
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE.md](LICENSE.md) file for details.
